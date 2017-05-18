@@ -25,3 +25,5 @@ Check as well if you can invoke GitHub Desktop
           -   Activate the venv by running C:\summation\flask\Scripts\activate.bat 
           -   pip install flask
           -   pip install flask-wtf,
+
+6. Then we access the application via localhost:5000 on the browser 
