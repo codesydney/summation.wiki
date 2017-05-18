@@ -11,6 +11,8 @@
 
 4. Go back to Github desktop, click on history and you should see your changes. 
 
+5. Create pull request via GitHub. This will send a request to the owner to merge your changes to the master. 
+
 
  
 
