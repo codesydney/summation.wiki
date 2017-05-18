@@ -1,7 +1,7 @@
 1. We did the five pre-requisite tasks prior to training session. 
 
 - Signup to Heroku
-- Signup to GitHub
+- Signup to GitHub (then provided the GitHub ID to engramar@code.sydney for inclusion in the group)
 - Install Github Desktop
 - Install Heroku CLI
 - Install Python 3.n
