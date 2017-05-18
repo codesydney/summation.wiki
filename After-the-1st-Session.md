@@ -19,4 +19,8 @@ Check as well if you can invoke GitHub Desktop
 
 4. We cloned https://github.com/codesydney/summation to C:/summation
 
-5.  
+5. We managed to run the application from the local machine. However, we need to do the following: 
+          -   You may need to rebuild your venv by renaming the old one and issuing ‘python –m venv flask’ command b
+          -   Activate the venv 
+          -   pip install flask
+          -   pip install flask-wtf,
