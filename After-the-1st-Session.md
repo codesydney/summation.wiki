@@ -22,6 +22,6 @@ Check as well if you can invoke GitHub Desktop
 5. We managed to run the application from the local machine. However, we need to do the following: 
 
           -   You may need to rebuild your venv by renaming the old one and issuing ‘python –m venv flask’ command b
-          -   Activate the venv 
+          -   Activate the venv by running C:\summation\flask\Scripts\activate.bat 
           -   pip install flask
           -   pip install flask-wtf,
