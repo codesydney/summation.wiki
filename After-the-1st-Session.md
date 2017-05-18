@@ -1,0 +1,22 @@
+1. We did the five pre-requisite tasks prior to training session. 
+
+- Signup to Heroku
+- Signup to GitHub
+- Install Github Desktop
+- Install Heroku CLI
+- Install Python 3.n
+
+2. Check if installation went well: 
+
+Issue the following commands via Command Line just to see whether they are recognised. 
+- python
+- git
+- heroku
+
+Check as well if you can invoke GitHub Desktop 
+
+3. We logged in to Github desktop.
+
+4. We cloned https://github.com/codesydney/summation to C:/summation
+
+5.  
